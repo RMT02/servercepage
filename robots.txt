@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://rmt02.github.io/servercepage/sitemap.xml
